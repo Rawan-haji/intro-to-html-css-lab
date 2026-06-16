@@ -1,0 +1,60 @@
+body {
+  background-color:lightgrey;
+  color:darkblue;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  margin: 0px;
+  
+}
+header {
+background-color:lightblue;
+color:darkslategray;
+text-align: center;
+padding: 0px;
+
+}
+nav{
+    color:dimgray;
+    margin: 0px;
+    font-weight: 200;
+}
+
+section{
+    background-color:lightsteelblue;
+    border: 1px solid black;
+    padding: 10px;
+    margin: 22px;
+}
+h1{
+font-size:43px ;
+color:cadetblue;
+}
+h2{
+font-size:25px ;
+color: burlywood;
+}
+
+h3{
+font-size: 18px;
+color:brown;
+}
+a{
+    color: blueviolet;
+text-decoration:underline;
+}
+#name{
+    color: palevioletred;
+    font-family:'Times New Roman', Times, serif;
+
+}
+.About{
+    color: darkslateblue;
+    font-weight: bold;
+}
+.Skills{
+    color:lightcoral;
+    font-style: italic;
+}
+img{
+    width: 200px;
+    border:5px solid black;
+}
